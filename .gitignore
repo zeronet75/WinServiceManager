@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+backupservices.json
+startup_overrides.json
+backup_state/
+build/
+dist/
+*.spec

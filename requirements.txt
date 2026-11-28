@@ -1,0 +1,3 @@
+# WinServiceManager no necesita dependencias externas.
+# Usa solo la biblioteca estándar: tkinter, ctypes, winreg, json, shutil.
+# PyInstaller solo es necesario para crear el EXE (ver build.ps1).
